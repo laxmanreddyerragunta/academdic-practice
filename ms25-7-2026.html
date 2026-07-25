@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <title> welcome to mern stack</title>
+    <body>
+        <center>
+        <p> always welcome you </p>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>studentID</th>
+                    <th>studentNAME</th>
+                    <th>studentDEPT</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>jwala reddy</td>
+                    <td>Aiml</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>anvitha reddy</td>
+                    <td>Aiml</td>
+                </tr>
+            </tbody>
+            <tr> welcome man</tr>
+        </table>
+        <br> <br>
+        <center>
+            <!-- for this toggle line comment type " ctrl + / " -->
+             <!-- form tags with input tags -->
+              <!-- post ,get , put , delete  -->
+               <form action="/backendApi/loginAction" method="post"
+               <h2>Student Data form</h2><br>
+               <label for="stdname">STD NAME</label>
+               <input type="text" name="std_name" id="name" placeholder="Enter the student name" >
+               <br> <br>
+               &emsp; &emsp;
+               <label for="stdmail">STD Email</label>
+               <input type="email" name="std_email" id="name" placeholder="Enter the student email" >
+               &emsp;
+               <label for="stdmailpass">STD Email password</label>
+               <input type="password" name="email_password" id="password" placeholder="Enter the email password" required >
+               <br> <br>
+               <label for="phone"> Std phone number</label>
+               <input type="tel" name="phone" id="phone" placeholder="enter the phone number" required >
+               <br> <br>
+               <label for="gender"> Std Gender </label>
+               <input type="radio" name="gender" value="Female" required > Female
+               <input type="radio" name="gender" value="male" requied > Male
+               <br> <br>
+               <label for="Dept"> Std Department  </label>
+               <!-- select -->
+                <select name="Std_dept" id="dept" required>
+                    <option value=" "> Select Department </option>
+                    <option value="AIML-A"> AIML-A</option>
+                    <option value="AIML-B"> AIML-B</option>
+                    <option value="AIML-C"> AIML-C</option>
+                    <option value="AIML-D"> AIML-D</option>
+                </select>
+                <br> <br>
+                <label for="Adress"> Std Adress </label>
+                <!-- text Area -->
+                 <textarea name="Adress" id="adress" required> </textarea>
+                 <br> <br>
+                 <label for="Skills"> Std Skills </label>
+                 <input type="checkbox" name="Skills" value="HTML" required>HTML
+                 <input type="checkbox" name="Skills" value="CSS" required>CSS
+                 <input type="checkbox" name="Skills" value="Js" required>Js
+                 <input type="checkbox" name="Skills" value="Node Js" required>Node Js
+                 <br> <br>
+                 <label for="StdDOJ"> STD DOJ</label>
+                 <input type="date" name="DOJ" required>
+                 <br> <br>
+                 <label for="StdDOJ"> STD DOB</label>
+                 <input type="datetime-local" name="DOB" required>
+                 <br> <br>
+                 <label for="salary"> STD salary</label>
+                 <input type="number" name="salary" id="salary" placeholder="Enter the salary" required>
+                 <br> <br>
+                 <label for="image">Std Image</label>
+                 <input type="file" name="image" id="image" placeholder="Std image" required>
+               <br> <br>
+               <input type="hidden" name="Std_ID" value="std101">
+               <label for="stdname"> Instituition Name</label>
+               <input type="text" name="Inst_name" value="vignan University" readonly>
+               <br> <br>
+               <input type="submit" value="store The Student Data"
+               </form>
+        </center>
+    </body>
+</html>
